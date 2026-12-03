@@ -5,152 +5,175 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="generator" content="Cervus HQ template">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0E1420">
-<title>Hunter Landscape · Landscaping in Yorba Linda</title>
+<meta name="theme-color" content="#0F1B2D">
+<title>Hunter Landscape · Commercial Landscaping · Yorba Linda</title>
 <style>
-:root{--bg:#0E1420;--panel:#151D2C;--line:rgba(255,255,255,.09);--ink:#F3F5F8;--dim:#A3ADBF;--accent:#3DDC84;--on:#06140C;
+:root{--navy:#0F1B2D;--navy2:#16263D;--bg:#F5F7FA;--panel:#FFFFFF;--line:#DDE3EA;--ink:#132033;--dim:#556274;
+  --accent:#1D5FBF;--on:#FFFFFF;--soft:color-mix(in srgb,var(--accent) 10%,#fff);--glow:color-mix(in srgb,var(--accent) 55%,#fff);
   --f:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;font:17px/1.6 var(--f);color:var(--ink);background:var(--bg)}
 a{color:inherit}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
-.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
-h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.02em}
-h1{font-size:clamp(40px,6.2vw,76px);font-weight:800}
-h2{font-size:clamp(30px,4vw,46px);font-weight:800}
-h3{font-size:20px;font-weight:700}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.015em}
+h1{font-size:clamp(38px,5.6vw,68px);font-weight:750}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:750}
+h3{font-size:19px;font-weight:700}
 p{margin:0 0 1em}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
-.eyebrow::before{content:"";width:28px;height:3px;background:var(--accent);border-radius:2px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:12px;font-weight:800;font-size:17px;text-decoration:none;transition:transform .15s,filter .15s}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
-.btn.main{background:var(--accent);color:var(--on);box-shadow:0 14px 32px -14px var(--accent)}
-.btn.ghost{border:2px solid var(--line);color:var(--ink)}
+.eyebrow{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.dark .eyebrow{color:var(--glow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:6px;font-weight:700;font-size:16px;text-decoration:none;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.07)}
+.btn.main{background:var(--accent);color:var(--on)}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+.btn.line{border:1.5px solid var(--line);color:var(--ink);background:#fff}
 /* top bar */
-.top{position:sticky;top:0;z-index:5;background:rgba(14,20,32,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
-.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;text-decoration:none}
-.mark{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--accent);color:var(--on);font-weight:900;font-size:20px}
-.top nav{margin-left:auto;display:flex;gap:22px;font-size:15px;color:var(--dim)}
-.top nav a{text-decoration:none}.top nav a:hover{color:var(--ink)}
-.top .btn{padding:11px 18px;font-size:15px}
-@media (max-width:820px){.top nav{display:none}.top .btn{margin-left:auto}}
+.top{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:70px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:750;font-size:19px;text-decoration:none}
+.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:6px;background:var(--accent);color:var(--on);font-weight:800}
+.top nav{margin-left:auto;display:flex;gap:24px;font-size:15px;color:#B9C4D3}
+.top nav a{text-decoration:none}.top nav a:hover{color:#fff}
+.top .btn{padding:10px 18px;font-size:15px}
+@media (max-width:860px){.top nav{display:none}.top .btn{margin-left:auto}}
 /* hero */
-.hero{position:relative;overflow:hidden;padding:90px 0 80px}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
-  radial-gradient(700px 420px at 88% 10%,color-mix(in srgb,var(--accent) 26%,transparent),transparent 65%),
-  repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 26px)}
-.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
-.hero p.lead{font-size:20px;color:var(--dim);max-width:34em;margin:22px 0 30px}
-.cta{display:flex;flex-wrap:wrap;gap:14px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}
-.facts h3{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
-.facts ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.facts li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
-.facts li::before{content:"✓";flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--on);font-size:14px;font-weight:900}
-@media (max-width:900px){.hero{padding:60px 0}.hero .wrap{grid-template-columns:1fr}}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:96px 0 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) 0 0/64px 64px,
+  linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/64px 64px;
+  mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.3fr .7fr;gap:56px;align-items:end}
+.hero p.lead{font-size:20px;color:#C6D0DD;max-width:34em;margin:22px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:26px;margin-bottom:56px}
+.panel h3{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#B9C4D3;margin-bottom:16px}
+.panel ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.panel li{display:flex;gap:12px;font-weight:600}
+.panel li::before{content:"";flex:none;width:10px;height:10px;margin-top:8px;border-radius:2px;background:var(--accent)}
+.strip{position:relative;margin-top:24px;border-top:1px solid rgba(255,255,255,.1)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);align-items:stretch}
+.strip div{padding:22px 0;font-size:14px;color:#B9C4D3}
+.strip b{display:block;color:#fff;font-size:16px}
+@media (max-width:900px){.hero{padding-top:60px}.hero .wrap{grid-template-columns:1fr;gap:0}.panel{margin:36px 0 0}
+  .strip .wrap{grid-template-columns:1fr 1fr}}
 /* sections */
-section{padding:84px 0}
-.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:38px}
-.head p{color:var(--dim);max-width:30em;margin:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-.svc{position:relative;transition:border-color .2s}
-.svc:hover{border-color:color-mix(in srgb,var(--accent) 60%,transparent)}
-.num{font-size:44px;font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--accent);margin-bottom:16px}
+section{padding:88px 0}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:40px}
+.head p{color:var(--dim);margin:0}
+@media (max-width:820px){.head{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.svc{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:30px 28px;transition:background .2s}
+.svc:hover{background:var(--soft)}
+.num{font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--accent);margin-bottom:18px}
 .svc p{color:var(--dim);margin:10px 0 0}
 .about{background:var(--panel);border-block:1px solid var(--line)}
-.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
-.badge{aspect-ratio:1;max-width:360px;border-radius:24px;display:grid;place-items:center;text-align:center;padding:30px;
-  background:linear-gradient(150deg,color-mix(in srgb,var(--accent) 85%,#000),color-mix(in srgb,var(--accent) 40%,#000));color:#fff}
-.badge b{display:block;font-size:84px;line-height:1;font-weight:900}
-.badge span{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;opacity:.85}
+.about .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
 .about p{color:var(--dim);font-size:18px}
-@media (max-width:900px){.about .wrap{grid-template-columns:1fr}.badge{max-width:220px}}
-.why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.why .card{border-top:4px solid var(--accent)}
+.who{background:var(--navy);color:#fff;border-radius:10px;padding:34px}
+.who h3{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#B9C4D3;margin-bottom:18px}
+.who ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.who li{padding:14px 16px;border:1px solid rgba(255,255,255,.12);border-radius:6px;font-weight:600}
+@media (max-width:900px){.about .wrap{grid-template-columns:1fr;gap:36px}}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:30px}
+.why .card::before{content:"";display:block;width:36px;height:4px;background:var(--accent);margin-bottom:20px}
 .why p{color:var(--dim);margin:10px 0 0}
 @media (max-width:820px){.why{grid-template-columns:1fr}}
-.rev{border:2px dashed var(--line);border-radius:18px;padding:26px;color:var(--dim)}
-.rev .stars{color:var(--accent);letter-spacing:4px;margin-bottom:8px}
-.area{text-align:center;background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--accent) 10%,transparent))}
-.area p{color:var(--dim);max-width:36em;margin:16px auto 0}
-.contact .card{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:40px}
-.contact .lines{display:grid;gap:10px;font-size:18px}
+.projects{background:var(--panel);border-top:1px solid var(--line)}
+.ph{aspect-ratio:4/3;border:2px dashed var(--line);border-radius:10px;display:grid;place-items:center;text-align:center;padding:20px;color:var(--dim);background:var(--bg)}
+.ph b{display:block;color:var(--ink)}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media (max-width:820px){.cases{grid-template-columns:1fr}}
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.contact p{color:#C6D0DD}
+.contact .lines{display:grid;gap:12px;font-size:18px}
 .contact .lines a{text-decoration:none;font-weight:700}
-.contact .big{font-size:clamp(28px,3.6vw,40px);font-weight:900;color:var(--accent);text-decoration:none}
-@media (max-width:820px){.contact .card{grid-template-columns:1fr;padding:28px}}
-footer{border-top:1px solid var(--line);padding:30px 0 100px;color:var(--dim);font-size:14px}
+.contact .big{font-size:clamp(28px,3.4vw,38px);font-weight:800;color:var(--glow)}
+.contact .box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:30px}
+.contact ol{margin:0 0 22px;padding-left:20px;color:#C6D0DD}.contact ol li{margin-bottom:6px}
+@media (max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+footer{background:#0A1320;color:#8D99AA;padding:28px 0 100px;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
 .callbar{display:none}
-@media (max-width:700px){.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:6}.callbar .btn{flex:1}}
+@media (max-width:700px){.top .btn{display:none}.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:6}.callbar .btn{flex:1}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="logo" href="#top"><span class="mark">H</span>Hunter Landscape</a>
-  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#why">Why us</a><a href="#contact">Contact</a></nav>
-  <a class="btn main" href="tel:7149862400">Call (714) 986-2400</a>
+  <nav><a href="#services">Capabilities</a><a href="#about">Company</a><a href="#why">Why us</a><a href="#contact">Contact</a></nav>
+  <a class="btn main" href="tel:7149862400">(714) 986-2400</a>
 </div></header>
 
 <main id="top">
-<section class="hero"><div class="wrap">
+<section class="hero dark"><div class="wrap">
   <div>
-    <span class="eyebrow">Landscaping · Yorba Linda</span>
+    <span class="eyebrow">Commercial Landscaping</span>
     <h1 style="margin-top:18px">Commercial Landscapes Built and Kept Right</h1>
     <p class="lead">Design-build, construction and maintenance for properties across Southern California.</p>
     <div class="cta">
-      <a class="btn main" href="tel:7149862400">📞 Request a Proposal</a>
-      <a class="btn ghost" href="#services">See our services</a>
+      <a class="btn main" href="#contact">Request a Proposal</a>
+      <a class="btn ghost" href="#services">Our capabilities</a>
     </div>
   </div>
-  <div class="card facts">
-    <h3>Why Yorba Linda calls us</h3>
+  <div class="panel">
+    <h3>What sets us apart</h3>
     <ul><li>Start to Finish</li><li>Grown In-House</li><li>Always On Call</li></ul>
   </div>
-</div></section>
+</div>
+<div class="strip"><div class="wrap">
+  <div><b>Based in</b>Yorba Linda</div>
+  <div><b>Focus</b>Commercial properties</div>
+  <div><b>Services</b>Landscaping</div>
+  <div><b>Proposals</b>Call or email us</div>
+</div></div></section>
 
 <section id="services"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">What we do</span><h2 style="margin-top:12px">Services</h2></div><p>We offer a full range of landscaping services tailored to your needs.</p></div>
-  <div class="grid"><article class="card svc"><div class="num">01</div><h3>Design-Build</h3><p>One team takes your project from landscape plans to finished site.</p></article><article class="card svc"><div class="num">02</div><h3>Construction</h3><p>Installation crews that work alongside general contractors and site schedules.</p></article><article class="card svc"><div class="num">03</div><h3>Maintenance</h3><p>Ongoing care that keeps commercial and community properties looking sharp.</p></article><article class="card svc"><div class="num">04</div><h3>Our Own Nursery</h3><p>Plants grown in our eco-friendly nursery, ready for your project.</p></article><article class="card svc"><div class="num">05</div><h3>Tree Care</h3><p>Certified arborists from our Earthwise Arborists team.</p></article><article class="card svc"><div class="num">06</div><h3>24/7 Emergency Tree Crews</h3><p>Storm damage or a fallen tree, day or night.</p></article></div>
+  <div class="head"><div><span class="eyebrow">Capabilities</span><h2 style="margin-top:12px">What we deliver</h2></div><p>We offer a full range of landscaping services tailored to your needs.</p></div>
+  <div class="grid"><article class="svc"><div class="num">01</div><h3>Design-Build</h3><p>One team takes your project from landscape plans to finished site.</p></article><article class="svc"><div class="num">02</div><h3>Construction</h3><p>Installation crews that work alongside general contractors and site schedules.</p></article><article class="svc"><div class="num">03</div><h3>Maintenance</h3><p>Ongoing care that keeps commercial and community properties looking sharp.</p></article><article class="svc"><div class="num">04</div><h3>Our Own Nursery</h3><p>Plants grown in our eco-friendly nursery, ready for your project.</p></article><article class="svc"><div class="num">05</div><h3>Tree Care</h3><p>Certified arborists from our Earthwise Arborists team.</p></article><article class="svc"><div class="num">06</div><h3>24/7 Emergency Tree Crews</h3><p>Storm damage or a fallen tree, day or night.</p></article></div>
 </div></section>
 
 <section class="about" id="about"><div class="wrap">
-  <div class="badge"><div><b>H</b><span>Landscaping<br>Yorba Linda</span></div></div>
-  <div><span class="eyebrow">About us</span><h2 style="margin:12px 0 18px">Meet Hunter Landscape</h2><p>For over 40 years, Hunter Landscape has worked with developers, property managers, general contractors and landscape architects across Southern California. From the first plan to years of upkeep, we handle the whole life of a landscape, backed by our own nursery and arborist team.</p></div>
-</div></section>
-
-<section id="why"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">The difference</span><h2 style="margin-top:12px">Why choose us</h2></div></div>
-  <div class="why"><div class="card"><h3>Start to Finish</h3><p>Design, build and maintenance under one roof, so nothing gets lost between crews.</p></div><div class="card"><h3>Grown In-House</h3><p>Our own eco-friendly nursery supplies the plants we install.</p></div><div class="card"><h3>Always On Call</h3><p>Earthwise Arborists runs emergency tree crews 24/7.</p></div></div>
-</div></section>
-
-<section><div class="wrap">
-  <div class="head"><div><span class="eyebrow">Reviews</span><h2 style="margin-top:12px">What customers say</h2></div><p>Real reviews from your customers go here.</p></div>
-  <div class="grid">
-    <div class="rev"><div class="stars">★★★★★</div>Your customer review goes here.</div>
-    <div class="rev"><div class="stars">★★★★★</div>Your customer review goes here.</div>
-    <div class="rev"><div class="stars">★★★★★</div>Your customer review goes here.</div>
+  <div><span class="eyebrow">Company</span><h2 style="margin:12px 0 18px">About Hunter Landscape</h2><p>For over 40 years, Hunter Landscape has worked with developers, property managers, general contractors and landscape architects across Southern California. From the first plan to years of upkeep, we handle the whole life of a landscape, backed by our own nursery and arborist team.</p></div>
+  <div class="who">
+    <h3>Built for</h3>
+    <ul><li>Property managers and HOAs</li><li>Developers and general contractors</li><li>Business parks and commercial sites</li></ul>
   </div>
 </div></section>
 
-<section class="area"><div class="wrap">
-  <span class="eyebrow">Service area</span><h2 style="margin-top:12px">Proudly serving Yorba Linda</h2>
-  <p>Local, nearby and ready to help. Not sure if we cover your street? Give us a call and ask.</p>
+<section id="why"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Why us</span><h2 style="margin-top:12px">A partner for the long run</h2></div></div>
+  <div class="why"><div class="card"><h3>Start to Finish</h3><p>Design, build and maintenance under one roof, so nothing gets lost between crews.</p></div><div class="card"><h3>Grown In-House</h3><p>Our own eco-friendly nursery supplies the plants we install.</p></div><div class="card"><h3>Always On Call</h3><p>Earthwise Arborists runs emergency tree crews 24/7.</p></div></div>
 </div></section>
 
-<section class="contact" id="contact"><div class="wrap"><div class="card">
-  <div><span class="eyebrow">Get in touch</span><h2 style="margin:12px 0 16px">Let&#x27;s get your project started</h2>
+<section class="projects"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Projects</span><h2 style="margin-top:12px">Recent work</h2></div><p>Photos and short write-ups of real projects go here.</p></div>
+  <div class="cases">
+    <div class="ph"><div><b>Project photo</b>Property name, city and scope of work</div></div>
+    <div class="ph"><div><b>Project photo</b>Property name, city and scope of work</div></div>
+    <div class="ph"><div><b>Project photo</b>Property name, city and scope of work</div></div>
+  </div>
+</div></section>
+
+<section class="contact dark" id="contact"><div class="wrap">
+  <div><span class="eyebrow">Request a proposal</span><h2 style="margin:12px 0 18px">Tell us about your property</h2>
+    <p>Send us the property address, the scope you have in mind and your timeline, and we'll get back to you.</p>
     <div class="lines">
       <a class="big" href="tel:7149862400">(714) 986-2400</a>
       <a href="mailto:info@hunterlandscape.net">info@hunterlandscape.net</a>
       
     </div></div>
-  <div class="cta" style="justify-content:flex-end"><a class="btn main" href="tel:7149862400">Request a Proposal</a><a class="btn ghost" href="mailto:info@hunterlandscape.net">Send an email</a></div>
-</div></div></section>
+  <div class="box">
+    <ol><li>Tell us about the property and the scope</li><li>We review it and ask any questions</li><li>You get a written proposal</li></ol>
+    <div class="cta"><a class="btn main" href="mailto:info@hunterlandscape.net">Email project details</a><a class="btn ghost" href="tel:7149862400">Call (714) 986-2400</a></div>
+  </div>
+</div></section>
 </main>
 
 <footer><div class="wrap"><span>© 2026 Hunter Landscape · Yorba Linda</span><span>Homepage concept by Cervus Digital</span></div></footer>
-<div class="callbar"><a class="btn main" href="tel:7149862400">📞 Call (714) 986-2400</a></div>
+<div class="callbar"><a class="btn main" href="tel:7149862400">Call (714) 986-2400</a></div>
 </body>
 </html>
